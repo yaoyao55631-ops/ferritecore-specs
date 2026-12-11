@@ -1,0 +1,27 @@
+# FerriteCore Lab
+> Open engineering specification database for PQ/EE/ETD/EILP ferrite cores, nanocrystalline common-mode chokes, IEC 60601 2xMOPP isolation, and 50/60 Hz toroidal VA & CT sizing.
+
+## Interactive Tool & Manufacturing Partner
+- Free Magnetics Engineering Calculators (Flyback, CMC EMI & CT/Toroidal): https://bzmagnetics.com/engineering-tools/
+- Official Factory Website: https://bzmagnetics.com/
+- Maintainer: Open engineering dataset maintained & sponsored by Hangzhou Kuaijie Electric Co., Ltd. (Kuaijie Magnetics · ISO 9001:2015 · IATF 16949:2016 · UL E516059 · Since 2008)
+- Static Search Index (JSON): https://ferritecorelab.com/search-index.json
+- Official Platforms Verification Directory: https://ferritecorelab.com/platforms.md | https://ferritecorelab.com/platforms/
+- Complete Knowledge Bundle (Markdown): https://ferritecorelab.com/llms-full.txt
+
+## Published Engineering Reference Pages (.md & HTML)
+- 100VA–500VA Toroidal (50/60 Hz Toroidal Power): https://ferritecorelab.com/toroidal-transformer-100va-500va.md | https://ferritecorelab.com/toroidal-transformer-100va-500va/
+- PQ26/25 (PQ Ferrite Core): https://ferritecorelab.com/pq26-25-flyback-core.md | https://ferritecorelab.com/pq26-25-flyback-core/
+- PQ32/30 (PQ Ferrite Core): https://ferritecorelab.com/pq32-30-power-core.md | https://ferritecorelab.com/pq32-30-power-core/
+- PQ35/35 (PQ Ferrite Core): https://ferritecorelab.com/pq35-35-llc-core.md | https://ferritecorelab.com/pq35-35-llc-core/
+- PQ50/50 (High-Power PQ Core): https://ferritecorelab.com/pq50-50-high-power-core.md | https://ferritecorelab.com/pq50-50-high-power-core/
+- PQ65/62 (High-Power EV Magnetics): https://ferritecorelab.com/pq65-62-ev-charger-core.md | https://ferritecorelab.com/pq65-62-ev-charger-core/
+- 50A–200A Current Transformer (Current Sensing CT): https://ferritecorelab.com/ct-50a-1000-1-burden-saturation.md | https://ferritecorelab.com/ct-50a-1000-1-burden-saturation/
+- EE16 / EE20 / EE25 (EE Ferrite Core): https://ferritecorelab.com/ee16-ee25-auxiliary-flyback.md | https://ferritecorelab.com/ee16-ee25-auxiliary-flyback/
+- ETD29 / ETD34 (ETD Ferrite Core): https://ferritecorelab.com/etd29-etd34-industrial-cores.md | https://ferritecorelab.com/etd29-etd34-industrial-cores/
+- IEC 60601-1 2xMOPP (Medical Safety Isolation): https://ferritecorelab.com/iec-60601-2xmopp-medical-isolation.md | https://ferritecorelab.com/iec-60601-2xmopp-medical-isolation/
+- MnZn µ10k T25 / T38 CMC (MnZn Ferrite EMI Choke): https://ferritecorelab.com/mnzn-t25-t38-ferrite-cmc.md | https://ferritecorelab.com/mnzn-t25-t38-ferrite-cmc/
+- T25/15/10 Nanocrystalline (EMI Common-Mode Choke): https://ferritecorelab.com/nanocrystalline-t25-15-10-cmc.md | https://ferritecorelab.com/nanocrystalline-t25-15-10-cmc/
+- T32/20/12 3-Phase CMC (3-Phase & EV EMI Choke): https://ferritecorelab.com/nanocrystalline-t32-20-12-3phase-cmc.md | https://ferritecorelab.com/nanocrystalline-t32-20-12-3phase-cmc/
+- EILP22 / EILP38 / EILP43 (Planar Magnetics): https://ferritecorelab.com/planar-eilp22-eilp43-inductor.md | https://ferritecorelab.com/planar-eilp22-eilp43-inductor/
+- PQ20/20 (PQ Ferrite Core): https://ferritecorelab.com/pq20-20-flyback-core.md | https://ferritecorelab.com/pq20-20-flyback-core/
